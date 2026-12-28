@@ -84,3 +84,24 @@ body {
     grid-column: 2 / span 2;
     background-color: hsl(0, 10%, 27%);
 }
+
+/* Below the 1200px design width: let the page grow and the cards stack */
+@media (max-width: 1240px) {
+    body {
+        width: 100%;
+        height: auto;
+        min-height: 100vh;
+        padding: 24px;
+    }
+    .container {
+        width: 100%;
+        max-width: 640px;
+        height: auto;
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+    }
+    .one, .three, .five {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
